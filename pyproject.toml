@@ -1,0 +1,27 @@
+[project]
+name = "04_simple_agent"
+version = "0.1.0"
+description = "Axente simple"
+requires-python = "==3.11.5"
+
+[tool.poetry]
+name = "04-simple-agent"
+version = "0.1.0"
+description = ""
+authors = ["julio colomer <info@aiaccelera.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "3.11.5"
+jupyterlab = "^4.2.4"
+langchain = "^0.2.11"
+langchain-openai = "^0.1.20"
+python-dotenv = "^1.0.1"
+langgraph = "^0.1.19"
+langchain-community = "^0.2.10"
+langchain-ollama = "^0.1.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
